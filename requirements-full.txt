@@ -2,7 +2,7 @@
 # Contract Risk Reviewer front end
 streamlit>=1.67.0
 # Structured extraction / typed risk report
-pydantic>=2.14.3
+pydantic>=2.14.4
 # Gradio 6.x supports Starlette 1.x (fixes HF Spaces Jinja2 TemplateResponse crash with Gradio 4.44 + Starlette 1.0).
 gradio==6.32.0
 gradio_client==2.7.2
