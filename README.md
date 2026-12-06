@@ -13,6 +13,7 @@ pinned: false
 # 📑 Contract Risk Reviewer
 
 [![CI](https://github.com/Karthik0809/contract-risk-reviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/Karthik0809/contract-risk-reviewer/actions/workflows/ci.yml)
+[![AI models](https://www.versyka.com/api/badge/Karthik0809/contract-risk-reviewer)](https://www.versyka.com/model-retirements#badge)
 ![Python](https://img.shields.io/badge/python-3.10%20|%203.11%20|%203.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
